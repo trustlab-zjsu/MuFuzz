@@ -117,8 +117,6 @@ We make all three datasets used in our paper publicly available. [Download](http
 
 ## Citation
 
-The BibTeX below is the original Google Scholar export.
-
 [Published paper](https://doi.org/10.1109/ICDE60146.2024.00158) · [Google Scholar](https://scholar.google.com/scholar?q=%22MuFuzz%3A+Sequence-Aware+Mutation+and+Seed+Mask+Guidance+for+Blockchain+Smart+Contract+Fuzzing%22)
 
 ```bibtex
