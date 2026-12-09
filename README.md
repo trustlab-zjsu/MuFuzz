@@ -117,15 +117,17 @@ We make all three datasets used in our paper publicly available. [Download](http
 
 ## Citation
 
-If you use this work, please cite the [paper](https://doi.org/10.1109/ICDE60146.2024.00158).
+The BibTeX below is the original Google Scholar export.
+
+[Published paper](https://doi.org/10.1109/ICDE60146.2024.00158) · [Google Scholar](https://scholar.google.com/scholar?q=%22MuFuzz%3A+Sequence-Aware+Mutation+and+Seed+Mask+Guidance+for+Blockchain+Smart+Contract+Fuzzing%22)
 
 ```bibtex
 @inproceedings{qian2024mufuzz,
-  title = {{MuFuzz}: Sequence-Aware Mutation and Seed Mask Guidance for Blockchain Smart Contract Fuzzing},
-  author = {Qian, Peng and Wu, Hanjie and Du, Zeren and Vural, Turan and Rong, Dazhong and Cao, Zheng and Zhang, Lun and Wang, Yanbin and Chen, Jianhai and He, Qinming},
-  booktitle = {2024 IEEE 40th International Conference on Data Engineering (ICDE)},
-  year = {2024},
-  pages = {1972--1985},
-  doi = {10.1109/ICDE60146.2024.00158}
+  title={Mufuzz: Sequence-aware mutation and seed mask guidance for blockchain smart contract fuzzing},
+  author={Qian, Peng and Wu, Hanjie and Du, Zeren and Vural, Turan and Rong, Dazhong and Cao, Zheng and Zhang, Lun and Wang, Yanbin and Chen, Jianhai and He, Qinming},
+  booktitle={2024 IEEE 40th International Conference on Data Engineering (ICDE)},
+  pages={1972--1985},
+  year={2024},
+  organization={IEEE}
 }
 ```
